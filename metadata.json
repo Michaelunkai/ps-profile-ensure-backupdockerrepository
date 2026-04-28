@@ -1,0 +1,15 @@
+﻿{
+    "function":  "Ensure-BackupDockerRepository",
+    "command":  "Ensure-BackupDockerRepository",
+    "source_profile":  "C:\\Users\\micha\\Documents\\WindowsPowerShell\\Microsoft.PowerShell_profile.ps1",
+    "source_start_line":  3429,
+    "source_end_line":  3521,
+    "source_line_count":  93,
+    "top_rank":  16,
+    "top_rank_line_count":  93,
+    "top_rank_start_line":  3429,
+    "top_rank_end_line":  3521,
+    "extracted_at":  "2026-04-28T03:12:28.1557483+03:00",
+    "repo":  "https://github.com/Michaelunkai/ps-profile-ensure-backupdockerrepository",
+    "script":  "F:\\study\\Learning\\01\\01\\Shells\\powershell\\profile-functions\\devops\\backup-docker\\repository-tools\\EnsureBackupdockerrepository\\Invoke-ensure-backupdockerrepository.ps1"
+}
